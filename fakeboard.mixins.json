@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.fakeboard.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["DrawContextMixin", "EntityRenderDispatcherMixin", "LivingEntityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
